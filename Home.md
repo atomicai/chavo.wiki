@@ -1,4 +1,4 @@
-Welcome to the # Whoosh 
+# Whoosh 
 
 [ЛЦТ](https://leaders2023.innoagency.ru/)
 
