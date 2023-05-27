@@ -22,4 +22,4 @@ docker-compose up -d
 * [Что лежит в RethinkDB?](https://github.com/atomicai/chavo/wiki/RethinkDB)
 
 ## Заметки со встреч
-* [Заметки со встреч](https://github.com/atomicai/chavo/wiki/Notes)chavo wiki!
+* [Заметки со встреч](https://github.com/atomicai/chavo/wiki/Notes)
