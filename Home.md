@@ -14,6 +14,11 @@ git clone git@github.com:atomicai/whooshui.git
 cd whoosh
 docker-compose up -d
 ```
+## Гайд для пользователя
+Зайти на главную страницу приложения, выбрать начальную и конечную точки пути и смотреть, как происходит магия
+
+Ссылка на лайв демо:
+// ссылка на демо
 
 ## Техническая информация
 * [Алгоритмы](https://github.com/atomicai/chavo/wiki/Algorithms)
