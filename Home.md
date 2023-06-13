@@ -25,6 +25,3 @@ docker-compose up -d
 * [Инфраструктура](https://github.com/atomicai/chavo/wiki/Infrastructure)
 * [Как общаемся в очередях?](https://github.com/atomicai/chavo/wiki/Interface)
 * [Что лежит в RethinkDB?](https://github.com/atomicai/chavo/wiki/RethinkDB)
-
-## Заметки со встреч
-* [Заметки со встреч](https://github.com/atomicai/chavo/wiki/Notes)
