@@ -42,6 +42,3 @@
 Едем из `V2` в `V3`? — Нет, `W23 = 1.0`
 
 > Это общая идея. Улучшения приветствуются.
-
-## Схема в Miro
-Схема без математики [https://miro.com/app/board/uXjVMG5AZaY=](https://miro.com/app/board/uXjVMG5AZaY=)
