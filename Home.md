@@ -6,7 +6,7 @@
 * [AI](https://github.com/atomicai/whooshai)
 
 ## Задачи
-[Общие](https://github.com/atomicai/chavo/issues)
+> [Общие](https://github.com/atomicai/chavo/issues)
 
 ## Как начать работать?
 
@@ -21,7 +21,7 @@ docker-compose up -d
 2. Перейти на `localhost:8888/path`
 
 ## Заметки со встреч
-* [Ссылка](https://github.com/atomicai/chavo/wiki/NB)
+> [Ссылка](https://github.com/atomicai/chavo/wiki/NB)
 
 ## Техническая информация
 * [Как общаемся в очередях?](https://github.com/atomicai/chavo/wiki/Interface)
