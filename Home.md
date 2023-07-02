@@ -17,6 +17,9 @@ docker-compose up -d
 ## Гайд для пользователя
 Зайти на главную страницу приложения, выбрать начальную и конечную точки пути и смотреть, как происходит магия
 
+## Misc
+https://youtube.com/playlist?list=PL2UmzTIzxgL7Bq-mW--vtsM2YFF9GqhVB
+
 ## Техническая информация
 * [Алгоритмы](https://github.com/atomicai/chavo/wiki/Algorithms)
 * [Инфраструктура](https://github.com/atomicai/chavo/wiki/Infrastructure)
