@@ -1,6 +1,6 @@
-# Whoosh
+# Главная
 
-## Репозитории
+## Whoosh репозитории
 * [Backend](https://github.com/atomicai/whoosh)
 * [Fronted](https://github.com/atomicai/whooshui)
 * [AI](https://github.com/atomicai/whooshai)
