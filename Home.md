@@ -22,7 +22,3 @@ docker-compose up -d
 
 ## Заметки со встреч
 > [Ссылка](https://github.com/atomicai/chavo/wiki/NB)
-
-## Техническая информация
-* [Как общаемся в очередях?](https://github.com/atomicai/chavo/wiki/Interface)
-* [Что лежит в RethinkDB?](https://github.com/atomicai/chavo/wiki/RethinkDB)
