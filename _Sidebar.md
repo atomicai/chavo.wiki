@@ -9,4 +9,4 @@
 
 # UI
 
-* [Основная информация](https://github.com/atomicai/chavo/wiki/UI)
+* [Как устроен?](https://github.com/atomicai/chavo/wiki/UI)
