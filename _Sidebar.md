@@ -9,4 +9,4 @@
 
 # UI
 
-* [Как устроен?](https://github.com/atomicai/chavo/wiki/UI)
+* [Как устроен WhooshUI?](https://github.com/atomicai/chavo/wiki/WhooshUI)
