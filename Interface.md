@@ -8,13 +8,10 @@
 
 > `Python` https://www.w3schools.com/python/python_json.asp
 
-Используем три группы очередей
+## PathQuery
 
-* Dijkstra...
-* Star...
-* AI
+Здесь лежат входные данные
 
-## ...PathQuery
 ```json
 {
   "startPoint": {
@@ -29,7 +26,10 @@
 }
 ```
 
-## ...PathResponse
+## PathResponse
+
+Здесь лежит результат
+
 ```json
 {
   "path": [
@@ -46,16 +46,16 @@
 }
 ```
 
-## …RerankQuery
-(только для AI очереди)
+## RerankQuery
+
 ```json
 {
   "ready": false,
 }
 ```
 
-## …RerankResponse
-(только для AI очереди)
+## RerankResponse
+
 ```json
 {
   "ready": true,
