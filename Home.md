@@ -21,7 +21,7 @@ docker-compose up -d
 2. Перейти на `localhost:8888/path`
 
 ## Техническая информация
-* [Алгоритмы](https://github.com/atomicai/chavo/wiki/Algorithms)
 * [Инфраструктура](https://github.com/atomicai/chavo/wiki/Infrastructure)
 * [Как общаемся в очередях?](https://github.com/atomicai/chavo/wiki/Interface)
 * [Что лежит в RethinkDB?](https://github.com/atomicai/chavo/wiki/RethinkDB)
+* [Алгоритмы](https://github.com/atomicai/chavo/wiki/Algorithms)
