@@ -20,9 +20,6 @@ docker-compose up -d
 
 2. Перейти на `localhost:8888/path`
 
-## Misc
-https://youtube.com/playlist?list=PL2UmzTIzxgL7Bq-mW--vtsM2YFF9GqhVB
-
 ## Техническая информация
 * [Алгоритмы](https://github.com/atomicai/chavo/wiki/Algorithms)
 * [Инфраструктура](https://github.com/atomicai/chavo/wiki/Infrastructure)
