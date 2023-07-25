@@ -2,7 +2,7 @@
 
 ## Whoosh репозитории
 * [Backend](https://github.com/atomicai/whoosh)
-* [Fronted](https://github.com/atomicai/whooshui)
+* [Frontend](https://github.com/atomicai/whooshui)
 * [AI](https://github.com/atomicai/whooshai)
 
 ## Задачи
