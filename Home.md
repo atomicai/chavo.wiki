@@ -2,6 +2,7 @@
 
 ## Whoosh репозитории
 * [Backend](https://github.com/atomicai/whoosh)
+* [GoToFlask](https://github.com/alexey-kiselev333/rewriteGoToFlask)
 * [Frontend](https://github.com/atomicai/whooshui)
 * [AI](https://github.com/atomicai/whooshai)
 
