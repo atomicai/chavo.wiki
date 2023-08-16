@@ -19,7 +19,7 @@ cd whoosh
 docker-compose up -d
 ```
 
-2. Перейти на `localhost:8888/path`
+2. Перейти на `localhost:8888/`
 
 ## Заметки со встреч
 > [Ссылка](https://github.com/atomicai/chavo/wiki/NB)
